@@ -19,7 +19,7 @@ Trabalhei com desenvolvimento de aplicações web e mobile usando **Node.js** e 
 
 ## Projeto em destaque
 
-**Liveteam** — sistema inteligente de suporte nutricional personalizado com IA: back-end em Java com Clean Architecture, integração com a API do Gemini e persistência em PostgreSQL. (Código em breve neste perfil.)
+**Liveteam** — sistema inteligente de suporte nutricional personalizado com IA: back-end em Java com Clean Architecture, integração com a API do Gemini e persistência em PostgreSQL. Código: https://github.com/Luccas-Pierotti/Liveteam
 
 ## Contato
 
